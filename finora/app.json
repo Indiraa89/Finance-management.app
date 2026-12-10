@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Finora",
+    "slug": "finora",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#2E2A7B",
+    "android": { "package": "kz.finora.app" },
+    "ios": { "supportsTablet": false }
+  }
+}
